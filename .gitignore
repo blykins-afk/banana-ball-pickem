@@ -1,8 +1,8 @@
 node_modules/
-.env
-.env.local
-pickem.db
-pickem.db-wal
-pickem.db-shm
 .next/
+*.db
+.env.local
+.env
+.DS_Store
 dist/
+build/
