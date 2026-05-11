@@ -4,9 +4,9 @@
   "description": "Banana Ball Pick'em - A wagering game website",
   "main": "server.js",
   "scripts": {
+    "start": "node server.js",
     "dev": "concurrently \"next dev\" \"node server.js\"",
-    "build": "next build",
-    "start": "node server.js"
+    "build": "next build"
   },
   "dependencies": {
     "express": "^4.18.2",
